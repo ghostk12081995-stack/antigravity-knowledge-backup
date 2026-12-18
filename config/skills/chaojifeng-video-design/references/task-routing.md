@@ -1,0 +1,35 @@
+# 按任务加载方法
+
+先按观众所得选择场景，再读当前任务所需的一行。风格与场景可跨用，说明适配理由并重新核对事实、素材、阅读和能力。
+
+| 场景 | 观众所得与主要方法 |
+| --- | --- |
+| product-demo | 看懂真实任务、操作与结果；读 [产品表达](product-expression.md) |
+| knowledge-explainer | 理解概念、关系与过程；读 [物即解释](knowledge-visualization.md)、[行业规范](domain-standards.md)、[逐层递进](layered-reveal.md)和[知识包](knowledge-pack.md) |
+| news-brief | 分清事件、来源、日期、变化与未知；沿用知识包，额外核对时效与事实画面 |
+| image-story | 用给定图片建立顺序与重点；读 [素材表演与调度](asset-motion-direction.md)，保留主体与裁切安全 |
+| story-video | 保持人物、事件与转折连续；读 [镜头生产统筹](shot-production.md) |
+| feature-motion | 展示初态、触发、变化与终态；读 [视觉强调](visual-emphasis.md)和[产品表达](product-expression.md) |
+| brand-film | 建立品牌感受与视觉记忆；按 [创意导演](creative-direction.md) 区分事实、愿景和象征 |
+| music-visual | 用乐段、动机、变奏与释放组织体验；读 [音乐导演](music-direction.md)与[声音和节奏](sound-and-rhythm.md) |
+
+## 按明确意图补读
+
+| 用户意图或制作条件 | 路由与约束 |
+| --- | --- |
+| 诗词、乐器、景物与立体文字共同表达 | music-event-performance；在音乐驱动流程中补读 [诗词音乐世界](poetry-music-world.md)，按当前唱词和事件建立意象、运动映射与接触关系 |
+| 给定音乐、主题、风格，以三维对象响应音乐 | music-event-performance 的音乐先行分支；读 [音乐驱动三维世界](music-driven-world.md)，重建当前音乐与主题关系，默认连续完成；理论主题补知识表达 |
+| 概念、原理或机制需要音乐推进 | knowledge-music-explainer；读 [概念知识科普编排](knowledge-music-direction.md)，先按所选曲目的实际结构反推知识层与镜头 |
+| 用 Rap／嘻哈／说唱讲知识、历史、机制、产业或社会议题 | 自动选 knowledge-rap-explainer；读 [说唱科普](knowledge-rap-direction.md)。背景音乐需求不自动切 Rap，产品宣传按主要目标选配方 |
+| 产品宣传需要歌词、乐段组织动作或副歌变奏 | product-music-story；读 [产品音乐叙事](product-music-story.md)，先核任务与歌词主张 |
+| 信息流科普或宣传 | 默认读 [开场设计](opening-design.md)，检查首帧、前三秒、声音承接与正文兑现 |
+| 30 秒级发布片、多功能章节串联 | 读 [发布片语法](launch-film-grammar.md)，按需选 launch-film-arc／feature-chapter-reel；短单功能片只取合适部分 |
+| 角色表演、电影运镜、空间、灯光反射或跨引擎组装 | 读 [场景与工具组合](scene-tool-composition.md)，先写表情、姿势、移动与终态，再建场景 |
+| 角色、动作、道具、环境或声音资产 | 读 [制作工具合同](production-tool-contract.md)，先项目缓存与授权库，后补缺；HDRI 用同镜对照，日语旁白与 BGM 分流 |
+| 界面重点、操作解释与动态标注 | 读 [视觉强调](visual-emphasis.md)，定义目标与保护区，核相机映射、标签跟随和遮挡 |
+| 旁白、本人声音或角色讲解 | 读 [讲解导演](explainer-narration.md)，先清晰稿件和获准参考，再取得真实音频；不强制人物出镜或自动切付费服务 |
+| 寻找、生成、组合或分层素材 | 读 [素材选择](asset-routing.md)；独立移动、装回与跨镜接力再读 [素材调度](asset-motion-direction.md) |
+| 研究参考成片与创作过程 | 读 [参考片研究](reference-film-study.md)，保留指令、版本、失败与产物对应，区分观察、测量、推断和未听审 |
+| 组合局部表达与动作 | 读 [表达组合](expression-method.md)；动作、关系、约束、配方和生产规则分别使用，查询条目不等于调用特效 |
+
+配方音乐配置运行时读取：用户指定 → 项目已选 → 当前配方默认。单次选曲不改候选池，明确加入候选或设为默认后才改配置；换曲重新量时，源缺失不静默替换。完整规则见 [音乐导演](music-direction.md)。

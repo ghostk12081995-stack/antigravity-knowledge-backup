@@ -1,0 +1,24 @@
+{
+  "name": "Nha Khoa 2 (Sony S-Log3 TVC LUT - V2 Clean Beauty)",
+  "description": "Professional dental aesthetic color grading pipeline for Sony S-Log3: De-Log custom TVC LUT (Slog3cine tvc luts_5.C3695.cube) with neutralized green/blue casts, warm luminous porcelain-fair skin tone (Temp +7.8, Tint +9.2), crystalline translucent white teeth (Whites +28.0), and deep punchy S-curve commercial TVC contrast (Contrast +35, Highlights +4, Shadows -10, Blacks -20, Sharpen +20).",
+  "layer_v3_adjustment": {
+    "input_lut": "D:\\Luts\\Slog3cine tvc luts_5.C3695.cube",
+    "white_balance": {
+      "temperature": 7.8,
+      "tint": 9.2
+    },
+    "tone_s_curve": {
+      "exposure": 0.40,
+      "contrast": 35.0,
+      "highlights": 4.0,
+      "shadows": -10.0,
+      "whites": 28.0,
+      "blacks": -20.0
+    },
+    "creative": {
+      "sharpen": 20.0,
+      "vibrance": 18.0,
+      "saturation": 106.0
+    }
+  }
+}

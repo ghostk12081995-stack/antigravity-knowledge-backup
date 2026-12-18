@@ -1,0 +1,40 @@
+{
+  "name": "TVC Warm Clean Beauty (Sony S-Log3)",
+  "description": "2-layer professional color grading pipeline for Sony S-Log3: De-Log Sony Type A Rec.709 with clean translucent whites, peach warm skin tone, cozy ambient background, and punchy TVC commercial contrast.",
+  "layers": {
+    "v2_technical_normalization": {
+      "input_lut": "D:\\Luts\\SonyLookProfiles_SLog3_SGamut3Cine\\2_SGamut3CineSLog3_To_LC-709TypeA.cube",
+      "white_balance": {
+        "temperature": -1.0,
+        "tint": 1.2
+      },
+      "tone": {
+        "exposure": 0.10,
+        "contrast": 8.0,
+        "whites": 12.0,
+        "black": -10.0
+      },
+      "creative": {
+        "vibrance": 8.0
+      }
+    },
+    "v3_creative_look": {
+      "white_balance": {
+        "temperature": 3.0,
+        "tint": 1.8
+      },
+      "tone": {
+        "contrast": 18.0,
+        "highlights": -8.0,
+        "shadows": -8.0,
+        "whites": 10.0,
+        "black": -14.0
+      },
+      "creative": {
+        "sharpen": 15.0,
+        "vibrance": 18.0,
+        "saturation": 105.0
+      }
+    }
+  }
+}

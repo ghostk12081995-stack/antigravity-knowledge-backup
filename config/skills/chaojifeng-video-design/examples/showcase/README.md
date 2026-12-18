@@ -1,0 +1,72 @@
+# 成片案例
+
+本页按音乐视觉作品、说唱知识解说、音乐产品解说三类汇总高亮。点击播放器即可在本页观看，片段均保留原声。
+
+## 音乐视觉作品
+
+### 水墨山河
+
+https://github.com/user-attachments/assets/95b117d6-ba08-4714-9869-c0dc6b7cdab1
+
+墨点、峡谷与山河拉升。15秒连续选段，原片 33.6–48.6 秒；保留凤凰传奇《山河图》音轨。
+
+### 青花烟雨
+
+https://github.com/user-attachments/assets/de15cfd8-d5f6-4a2d-9d11-bf17b719cc8a
+
+从器物纹样穿入烟雨山水。15秒连续选段，原片 17.5–32.5 秒；保留周杰伦《青花瓷》音轨。
+
+### 琵琶江月
+
+https://github.com/user-attachments/assets/d585b421-229a-401b-8006-09e12e468305
+
+琴弦、水波、笔触与立体诗字形成接力。15秒连续选段，取自《琵琶行·江月》23.5–38.5秒，保留奇然、沈谧仁《琵琶行》音轨。方法见 [诗词音乐世界](../../references/poetry-music-world.md)。
+
+### 三维数学世界
+
+https://github.com/user-attachments/assets/dbc46343-0914-4c86-a258-c79100bd1997
+
+穿越无穷符号，展开波形与公式。15秒连续选段，原片 36.0–51.0 秒；保留《三角函数之歌》音轨。
+
+README 使用720p原生视频预览，以当前封面作为第一帧，时长和音乐时间线保持不变。1080p片段与封面保存在 [作品目录](../../assets/gallery/originals/)，选段、校验值及预览对应见 [作品清单](../../assets/gallery/originals.json)。制作方法见 [音乐驱动三维世界](../../references/music-driven-world.md)。
+
+## 说唱知识解说
+
+### AI 闯关记
+
+https://github.com/user-attachments/assets/bced29b5-a55a-4f92-85a5-865c6730752a
+
+
+从开机、倒数和标题落点，切到“升级闯关”的副歌。进度条、阶梯、逐字字幕与节拍共同推进，用同一个闯关母题连接开场和段落转折。
+
+这是两段原片的高亮拼接，约 18.63 秒。依次取自 `00:00.500–00:09.500` 与 `00:29.533–00:39.167`，中间省略第一关正文。横屏 1280 × 720，30 fps，保留原声；拼接与结尾处做短声音淡化。
+
+可对照 [声音与节奏](../../references/sound-and-rhythm.md)、[创意导演](../../references/creative-direction.md) 和 [发布片语法](../../references/launch-film-grammar.md) 阅读。
+
+## 音乐产品解说
+
+### 小圆角
+
+https://github.com/user-attachments/assets/d87f8264-0a95-40d6-adbb-4e7e0afa32d3
+
+
+同一组九张小卡先随滑块变圆，再进入批量处理界面，最后组成环形展示。歌词、字幕和画面动作围绕“边角变温柔”推进，让功能变化有明确的视觉结果。
+
+片段长 22 秒，取自原片约 `00:22.033–00:44.033`。竖屏 720 × 1280，30 fps，保留原声；起止处做短淡入淡出。
+
+可对照 [产品任务证明](../../references/product-expression.md)、[素材表演与调度](../../references/asset-motion-direction.md) 和 [音乐导演](../../references/music-direction.md) 阅读。
+
+## 创作背景与溯源
+
+小圆角与AI闯关记由作者在 Cursor 中协作制作。下面的会话 ID 用于对应这两部作品的创作来源，不包含聊天内容，也不是公开分享链接。
+
+| 作品 | Cursor 会话 ID |
+| --- | --- |
+| 小圆角 | `3d62c03f-7ded-4f0d-8806-169697b0ffbb` |
+| AI 闯关记 | `ea170c35-525b-4fbe-8d27-e1d5e81c2f0e` |
+
+原片文件名、选段时间与文件校验值见 [案例清单](manifest.json)。仓库收录高亮视频，页面使用 GitHub 原生视频播放器。
+
+## 使用范围
+
+本目录的视频用于作者作品展示，不纳入仓库代码和方法文档的 MIT 许可。需要转载、改编或提取素材时，请先取得作者及相关权利人的许可。

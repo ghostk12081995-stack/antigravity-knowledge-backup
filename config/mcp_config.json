@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "photoshop": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\PC\\mcp\\photoshop-mcp\\node_modules\\@alisaitteke\\photoshop-mcp\\dist\\index.js"
+      ]
+    },
+    "premiere-pro": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\PC\\mcp\\Adobe_Premiere_Pro_MCP\\dist\\index.js"
+      ],
+      "env": {
+        "PREMIERE_TEMP_DIR": "C:\\Users\\PC\\AppData\\Local\\Temp\\premiere-mcp-bridge"
+      }
+    },
+    "motion": {
+      "url": "https://mcp.motion.dev"
+    },
+    "motion-plus": {
+      "url": "https://mcp.motion.dev/plus"
+    },
+    "saydi-voice": {
+      "url": "https://voice.saydi.ai/api/mcp"
+    },
+    "after-effects": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\PC\\after-effects-mcp\\build\\index.js"
+      ]
+    }
+  }
+}

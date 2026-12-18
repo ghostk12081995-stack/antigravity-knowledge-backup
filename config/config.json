@@ -1,0 +1,31 @@
+{
+  "sidecars": {
+    "swarm/swarm_board": {
+      "projectId": "e0b31172-b4bc-4401-ba4b-54a00c50bf7e",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    }
+  },
+  "userSettings": {
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_TURBO",
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "browserJsExecutionPolicy": "BROWSER_JS_EXECUTION_POLICY_TURBO",
+    "enableTerminalSandbox": false,
+    "globalPermissionGrants": {
+      "allow": [
+        "mcp(premiere-pro/invoke_tool)",
+        "mcp(premiere-pro/get_tool_schema)",
+        "mcp(premiere-pro/verify_premiere_connection)",
+        "mcp(premiere-pro/search_tools)",
+        "mcp(premiere-pro/list_sequences)",
+        "mcp(premiere-pro/evaluate_expression)"
+      ]
+    },
+    "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ALLOW",
+    "permissionGrantsV2Migrated": true,
+    "permissionPreset": "AGENT_PERMISSION_PRESET_TURBO",
+    "remoteControlHostname": "desktop-80ms2a2-radiant-star",
+    "sandboxEnabledAtV2Migration": false,
+    "themeMode": "THEME_MODE_LIGHT"
+  }
+}
